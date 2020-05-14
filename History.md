@@ -4,4 +4,6 @@ After a while, basic properties were added and accessed from the Last Operator P
 Cycles Render Setup was developed for a while, and eventually migrated into Render Setup with the addition of Eevee Setup. The actions were still controlled through the Last Operator Panel.<br><br>
 Then, PatBlend decided to add the settings into a UI Panel. That was the earliest version of the PatBlend Add-on, though it was still named Render Setup at the time. It had almost identical settings to the previous version, but was in the form of a Panel.<br><br>
 After a while, PatBlend developed other add-ons such as Quick Search and Unit Converter. When PatBlend housed these add-ons into the same panel, the name Render Setup was not fit anymore. That was when the name was changed to PatBlend Add-on.<br><br>
-The PatBlend Add-on today has more sub-add-ons than the previous one, and more are constantly being added.
+The PatBlend Add-on today has more sub-add-ons than the previous one, and more are constantly being added.<br><br>
+
+[Evolution](https://github.com/PatBlend/Patblend_Add-on/wiki/Evolution)
