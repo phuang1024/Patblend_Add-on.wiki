@@ -6,3 +6,5 @@
 <li>Render Setup 2: All properties and buttons were housed into a Panel.</li>
 <li>PatBlend Add-on: The add-on created by PatBlend that has a wide range of features.</li>
 </ol>
+<br>
+[Installation](https://github.com/PatBlend/Patblend_Add-on/wiki/Installation)
