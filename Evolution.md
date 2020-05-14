@@ -7,4 +7,5 @@
 <li>PatBlend Add-on: The add-on created by PatBlend that has a wide range of features.</li>
 </ol>
 <br>
+
 [Installation](https://github.com/PatBlend/Patblend_Add-on/wiki/Installation)
