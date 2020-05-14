@@ -1,1 +1,2 @@
-a
+<h1>How to use the Settings section</h1>
+The settings section is a group of elements that affect the way the Add-on is used or opens a link. It is broken down into two subpanels: Quick Settings and Links.
