@@ -8,3 +8,5 @@
 <li>Enable the checkbox for the Add-on.</li>
 </ol>
 <b>The add-on is ready to use!</b>
+
+[Initializing the Add-on](https://github.com/PatBlend/Patblend_Add-on/wiki/Initialization)
