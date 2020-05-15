@@ -7,6 +7,6 @@
 <li>Find the Python (.py) file included with this Add-on</li>
 <li>Enable the checkbox for the Add-on.</li>
 </ol>
-<b>The add-on is ready to use!</b><br>
+<b>The add-on is ready to use!</b><br><br>
 
 [Initializing the Add-on](https://github.com/PatBlend/Patblend_Add-on/wiki/Initialization)
